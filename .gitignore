@@ -12,8 +12,9 @@ __pycache__/
 .pytest_cache/
 *.egg-info/
 
-# Legacy/local images & generated draft previews
+# Legacy/local images, generated draft previews & local deliverables
 images/
+out/
 drafts/*.png
 drafts/*.gif
 *.tmp
