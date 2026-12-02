@@ -1,0 +1,19 @@
+# Local machine configuration
+config.toml
+
+# Virtual environments
+kraken_lcd_env/
+.venv/
+venv/
+
+# Python caches & test artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Legacy/local images & generated draft previews
+images/
+drafts/*.png
+drafts/*.gif
+*.tmp

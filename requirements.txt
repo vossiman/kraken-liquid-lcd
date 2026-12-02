@@ -1,0 +1,2 @@
+liquidctl>=1.16.0
+Pillow>=11.2.1
